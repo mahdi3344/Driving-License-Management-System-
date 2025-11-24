@@ -1,0 +1,30 @@
+C:\Users\Acer\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.dll
+C:\Users\Acer\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.pdb
+C:\Users\Acer\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.AssemblyReference.cache
+C:\Users\Acer\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.dll
+C:\Users\Acer\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.pdb
+C:\Users\USER\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.AssemblyReference.cache
+C:\Users\USER\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\USER\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.dll
+C:\Users\USER\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.pdb
+C:\Users\USER\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.dll
+C:\Users\USER\Dropbox\Personal\Advices\2021\19 - Full Real Project\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.pdb
+D:\DVLD_Last\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.dll
+D:\DVLD_Last\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.pdb
+D:\DVLD_Last\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.AssemblyReference.cache
+D:\DVLD_Last\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.CoreCompileInputs.cache
+D:\DVLD_Last\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.dll
+D:\DVLD_Last\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.pdb
+D:\Mahdi's core Projects\DVLD_Last\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.dll
+D:\Mahdi's core Projects\DVLD_Last\Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.pdb
+D:\Mahdi's core Projects\DVLD_Last\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.AssemblyReference.cache
+D:\Mahdi's core Projects\DVLD_Last\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.CoreCompileInputs.cache
+D:\Mahdi's core Projects\DVLD_Last\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.dll
+D:\Mahdi's core Projects\DVLD_Last\Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.pdb
+C:\Github-Projects\DVLD_Last\DVLD Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.dll
+C:\Github-Projects\DVLD_Last\DVLD Project\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.pdb
+C:\Github-Projects\DVLD_Last\DVLD Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.AssemblyReference.cache
+C:\Github-Projects\DVLD_Last\DVLD Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.CoreCompileInputs.cache
+C:\Github-Projects\DVLD_Last\DVLD Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.dll
+C:\Github-Projects\DVLD_Last\DVLD Project\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.pdb
